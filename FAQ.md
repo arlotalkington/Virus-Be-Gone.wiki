@@ -59,7 +59,7 @@
 **A:** Yes, it can watch your file system and react to changes using the `watchdog` module.
 
 ### **Q: Is there sound/alert support?**
-**A:** Yes! It plays an alert sound when threats are found.
+**A:** No. It does not play an alert sound when threats are found.
 
 ---
 
