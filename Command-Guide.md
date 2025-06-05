@@ -92,6 +92,15 @@ reload_sigs
 ```
 
 ---
+### `monitor <filepath>`
+Start real-time monitoring on the path provided,
+If no path is provided defaults to `C:`.
+
+**Example:**
+```
+monitor C:\Users\arlo\malware
+```
+---
 
 
 ## 🧼 Misc Tools
