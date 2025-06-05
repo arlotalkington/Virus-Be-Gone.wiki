@@ -57,6 +57,12 @@ To delete a quarantined file permanently:
 ```bash
 delete <quarantine_file>
 ```
+or
+
+```bash
+delete --all
+```
+
 Be careful—this cannot be undone.
 
 Tips & Best Practices
