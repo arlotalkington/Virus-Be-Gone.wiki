@@ -6,7 +6,7 @@
 **A:** It's a lightweight, command-line antivirus scanner built in Python. It supports full, quick, and custom scans, with signature-based detection, quarantine, and real-time monitoring.
 
 ### **Q: What platforms does it run on?**
-**A:** Currently Windows only, but a cross-platform version is in the works.
+**A:** Currently Windows only, but a cross-platform version is planned.
 
 ### **Q: Is it open source?**
 **A:** Yep! You can check out the full code and contribute on GitHub.
