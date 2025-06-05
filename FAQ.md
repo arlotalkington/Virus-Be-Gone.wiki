@@ -32,7 +32,7 @@
 **A:** They’re moved to a safe `quarantine/` folder where they can’t run or harm your system.
 
 ### **Q: Can I restore a file if it was wrongly flagged?**
-**A:** Yes! Use `quarantine restore <file_id>` to return it to its original location.
+**A:** Yes! Use `restore <file_id>` to return it to its original location.
 
 ---
 
