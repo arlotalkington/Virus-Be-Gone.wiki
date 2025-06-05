@@ -33,7 +33,7 @@ Each quarantined file is renamed to avoid conflicts and includes metadata for tr
 Run the Virus Be Gone command-line interface and type:
 
 ```bash
-quarantine list
+quarantines
 ```
 This will display all quarantined files, along with info like:
 
@@ -47,7 +47,7 @@ Threat detected
 If you believe a file was flagged incorrectly, you can restore it:
 
 ```bash
-quarantine restore <quarantine_file>
+restore <quarantine_file>
 ```
 This moves the file back to its original location.
 
@@ -55,7 +55,7 @@ This moves the file back to its original location.
 To delete a quarantined file permanently:
 
 ```bash
-quarantine delete <quarantine_file>
+delete <quarantine_file>
 ```
 Be careful—this cannot be undone.
 
